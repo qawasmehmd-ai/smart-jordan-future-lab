@@ -1,0 +1,27 @@
+'use strict';
+Object.assign(plans,{
+'Leak Sensor and Auto Valve':[['pipe','LEAKING PIPE'],['meter','WATER SENSOR'],['tap','AUTO VALVE'],'Pipe leaks unchecked'],
+'Smart Tank Level Guard':[['tank','ROOFTOP TANK'],['float','LEVEL PROBES'],['signal','PUMP CONTROL'],'Tank overflows'],
+'Rain-to-Roots Controller':[['roof','RAIN ROOF'],['meter','SOIL SENSOR'],['pipe','DRIP VALVE'],'Rainwater runs away'],
+'Light-Sensing Classroom Lamps':[['window','DAYLIGHT'],['meter','LIGHT SENSOR'],['signal','SMART LAMPS'],'Lights stay on'],
+'Solar Panel Sun Tracker':[['sun','MOVING LIGHT'],['meter','TWIN SENSORS'],['panel','TURNING PANEL'],'Fixed solar panel'],
+'Automatic Heat-Blocking Shade':[['sun','SUN HEAT'],['meter','ROOM SENSOR'],['panel','MOVING SHADE'],'Unshaded window'],
+'School Air Quality Beacon':[['school','SCHOOL GATE'],['meter','AIR SENSOR'],['signal','COLOR ALERT'],'No air information'],
+'Idling-Time Alert Gate':[['car','STOPPED CAR'],['clock','WAIT TIMER'],['sign','LED REMINDER'],'Long idling stop'],
+'Responsive Classroom Vent':[['school','CLASSROOM'],['meter','CO2 SENSOR'],['window','AUTO VENT'],'Closed vent'],
+'Soil-Moisture Drip Irrigator':[['plant','ROOT SOIL'],['meter','MOISTURE SENSOR'],['pipe','SMART DRIP'],'Fixed watering'],
+'Solar Smart Greenhouse Vent':[['house','GREENHOUSE'],['meter','HEAT SENSOR'],['window','AUTO ROOF'],'Closed greenhouse'],
+'Water-Demand Farm Zones':[['plant','ZONE A'],['meter','TWO SOIL SENSORS'],['pipe','TWO DRIP LINES'],'Equal water for all'],
+'Full-Bin Collection Signal':[['bin','WASTE BIN'],['meter','FILL SENSOR'],['signal','COLLECT ALERT'],'Overflowing bin'],
+'Guided Sorting Station':[['card','TAGGED ITEM'],['meter','CARD READER'],['bin','CORRECT BIN'],'Guess the bin'],
+'Smart Litter Hotspot Map':[['road','SCHOOL ZONES'],['card','LITTER COUNTS'],['signal','HOTSPOT MAP'],'Bins placed blindly'],
+'Vehicle-Count Traffic Lights':[['car','QUEUE SENSORS'],['signal','SMART SIGNAL'],['clock','FAIR TIMER'],'Fixed green time'],
+'Pedestrian-Request Crossing':[['sign','REQUEST BUTTON'],['signal','ALL-RED PHASE'],['clock','COUNTDOWN'],'Long crossing wait'],
+'Smart Bus Arrival Board':[['car','MODEL BUS'],['meter','CHECKPOINTS'],['sign','ARRIVAL BOARD'],'Unknown bus arrival'],
+'Rising-Water Early Alarm':[['tank','RISING WATER'],['float','TWO LEVELS'],['signal','SOUND ALARM'],'No early warning'],
+'Blocked-Drain Warning':[['road','RAIN ROAD'],['pipe','DRAIN SENSOR'],['signal','BLOCK ALERT'],'Unseen blockage'],
+'Automatic Model Flood Gate':[['tank','UPSTREAM WATER'],['meter','LEVEL SENSOR'],['wall','AUTO GATE'],'Open flood path'],
+'Smart Fridge Temperature Alarm':[['house','MODEL FRIDGE'],['meter','HEAT SENSOR'],['signal','FOOD ALERT'],'Warm fridge unseen'],
+'Use-First Date Assistant':[['card','DATED FOOD'],['clock','DATE LOGIC'],['shelf','FIRST SHELF'],'Forgotten food'],
+'Leftover-Weight Feedback':[['cup','FOOD PORTION'],['meter','RETURN SCALE'],['sign','NEXT PORTION'],'Repeated leftovers']
+});
